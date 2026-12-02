@@ -1,0 +1,53 @@
+@charset "UTF-8";
+/*
+ * Pretendard 서브셋 (제품 페이지용)
+ * - 원본 font.css(굵기당 약 760KB)와 같은 글꼴에서 자주 쓰는 글자만 남긴 파일 (굵기당 약 185KB)
+ * - 포함 글자 : KS X 1001 완성형 한글 2,350자 + 한글 자모 + 영문·숫자·문장부호 + 자주 쓰는 기호
+ *              + 제품 페이지·헤더·푸터에 실제로 쓰인 글자
+ * - 목록에 없는 드문 글자는 기본 글꼴로 표시됨
+ * - 사용하는 굵기만 : 400 / 500 / 600 / 700 / 800
+ */
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 400;
+    font-style: normal;
+    src: url("/css/fonts/Pretendard/subset/Pretendard-Regular.subset.woff2") format('woff2');
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 500;
+    font-style: normal;
+    src: url("/css/fonts/Pretendard/subset/Pretendard-Medium.subset.woff2") format('woff2');
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 600;
+    font-style: normal;
+    src: url("/css/fonts/Pretendard/subset/Pretendard-SemiBold.subset.woff2") format('woff2');
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 700;
+    font-style: normal;
+    src: url("/css/fonts/Pretendard/subset/Pretendard-Bold.subset.woff2") format('woff2');
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Pretendard';
+    font-weight: 800;
+    font-style: normal;
+    src: url("/css/fonts/Pretendard/subset/Pretendard-ExtraBold.subset.woff2") format('woff2');
+    font-display: swap;
+}
+
+/* Black Han Sans (컬러사과 로고·사과 글자·숫자용) : 쓰는 글자만 남긴 서브셋 약 6KB, SIL OFL 1.1 (fonts/BlackHanSans/OFL.txt) */
+@font-face {
+    font-family: 'Black Han Sans';
+    font-weight: 400;
+    font-style: normal;
+    src: url("/css/fonts/BlackHanSans/BlackHanSans-Regular.subset.woff2") format('woff2');
+    font-display: swap;
+}
