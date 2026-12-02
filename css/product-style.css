@@ -837,7 +837,7 @@ to{opacity:1;transform:none}
 .simtalk .faq-list>div{display:flex;flex-direction:column}
 .simtalk .faq-list dt{align-self:flex-end;max-width:88%;padding:1.1rem 1.8rem;border-radius:1.8rem 1.8rem .5rem 1.8rem;background:var(--blue-dk);color:#fff;font-size:1.6rem;font-weight:700;line-height:1.45}
 .simtalk .faq-list dd{position:relative;align-self:flex-start;max-width:82%;margin:.8rem 0 0 4.6rem;padding:1.1rem 1.8rem;border-radius:1.8rem 1.8rem 1.8rem .5rem;background:#fff;font-size:1.5rem;line-height:1.55;color:#3f4b5b;box-shadow:0 0 0 1px var(--line)}
-.simtalk .faq-list dd::before{content:"";position:absolute;left:-4.6rem;bottom:0;width:3.6rem;height:3.6rem;border-radius:1.2rem;background:#dcf7ea url("/images/product/simtalk_icon.webp") center/2.8rem no-repeat}
+.simtalk .faq-list dd::before{content:"";position:absolute;left:-4.6rem;bottom:0;width:3.6rem;height:3.6rem;border-radius:1.2rem;background:#dcf7ea url("../images/product/simtalk_icon.webp") center/2.8rem no-repeat}
 
 /* 08 다운로드 유도 */
 .simtalk .sec-cta{position:relative;overflow:hidden;background:linear-gradient(160deg,#8fd6c9,#3c9bf0);color:#0b2545;text-align:center;padding:10rem 0 11rem}

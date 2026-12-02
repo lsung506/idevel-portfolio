@@ -11,35 +11,35 @@
     font-family: 'Pretendard';
     font-weight: 400;
     font-style: normal;
-    src: url("/css/fonts/Pretendard/subset/Pretendard-Regular.subset.woff2") format('woff2');
+    src: url("fonts/Pretendard/subset/Pretendard-Regular.subset.woff2") format('woff2');
     font-display: swap;
 }
 @font-face {
     font-family: 'Pretendard';
     font-weight: 500;
     font-style: normal;
-    src: url("/css/fonts/Pretendard/subset/Pretendard-Medium.subset.woff2") format('woff2');
+    src: url("fonts/Pretendard/subset/Pretendard-Medium.subset.woff2") format('woff2');
     font-display: swap;
 }
 @font-face {
     font-family: 'Pretendard';
     font-weight: 600;
     font-style: normal;
-    src: url("/css/fonts/Pretendard/subset/Pretendard-SemiBold.subset.woff2") format('woff2');
+    src: url("fonts/Pretendard/subset/Pretendard-SemiBold.subset.woff2") format('woff2');
     font-display: swap;
 }
 @font-face {
     font-family: 'Pretendard';
     font-weight: 700;
     font-style: normal;
-    src: url("/css/fonts/Pretendard/subset/Pretendard-Bold.subset.woff2") format('woff2');
+    src: url("fonts/Pretendard/subset/Pretendard-Bold.subset.woff2") format('woff2');
     font-display: swap;
 }
 @font-face {
     font-family: 'Pretendard';
     font-weight: 800;
     font-style: normal;
-    src: url("/css/fonts/Pretendard/subset/Pretendard-ExtraBold.subset.woff2") format('woff2');
+    src: url("fonts/Pretendard/subset/Pretendard-ExtraBold.subset.woff2") format('woff2');
     font-display: swap;
 }
 
@@ -48,6 +48,6 @@
     font-family: 'Black Han Sans';
     font-weight: 400;
     font-style: normal;
-    src: url("/css/fonts/BlackHanSans/BlackHanSans-Regular.subset.woff2") format('woff2');
+    src: url("fonts/BlackHanSans/BlackHanSans-Regular.subset.woff2") format('woff2');
     font-display: swap;
 }

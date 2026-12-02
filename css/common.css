@@ -82,14 +82,14 @@
 .d-flex{display: flex;}
 .justify-between{justify-content: space-between;}
 .align-center{align-items: center;}
-.arrow-right{display: inline-block; margin-left: 1.4rem; width: 3rem; height: 1.5rem; background: url("/images/common/arrow_right_white.png") no-repeat center; background-size: contain;}
+.arrow-right{display: inline-block; margin-left: 1.4rem; width: 3rem; height: 1.5rem; background: url("../images/common/arrow_right_white.png") no-repeat center; background-size: contain;}
 /* button */
 .btn-white {width: 100%; height: 6.6rem; display: flex; align-items: center; justify-content: center; color: #343434; background: #fff; border-radius: 5rem; font-size: 3rem;}
 
 /* form */
 select, input:not([type="radio"]), input:not([type="checkbox"]), textarea {width: 100%; background: #333333; border: 1px solid #dfdfdf; border-radius: 10px; font-size: 1.4rem; padding: 1rem 1.5rem;}
 select, input:not([type="radio"]), input:not([type="checkbox"]) {height: 4.4rem;}
-select {-webkit-appearance: none; -moz-appearance: none;appearance: none; display: inline-block;width: 100%; padding: 0.8rem 3.1rem 1.4rem 1.5rem; background: #fff url("/images/common/arrow_down.svg") no-repeat 98% 50%;font-size: 1.6rem;font-weight: 400; line-height: 1.5;}
+select {-webkit-appearance: none; -moz-appearance: none;appearance: none; display: inline-block;width: 100%; padding: 0.8rem 3.1rem 1.4rem 1.5rem; background: #fff url("../images/common/arrow_down.svg") no-repeat 98% 50%;font-size: 1.6rem;font-weight: 400; line-height: 1.5;}
 .ipt-group {margin-top: 2rem; display: flex;align-items: center;}
 .ipt-group label {display: block; color: #202020; font-size: 1.5rem; width: 10.2rem; flex-shrink: 0; font-weight: 500;}
 .ipt-group:has(textarea) {align-items: baseline;}
@@ -253,11 +253,11 @@ footer .right .iso{margin-top: auto; width:16rem; }
   header{height: 6.4rem;}
   header .logo{width: 10rem;}
   header .gnb{display: none;}
-  header .menu-btn{width: 4rem; height: 4rem; -webkit-mask: url("/images/common/btn_menu.svg") no-repeat center; background-color: #fff;}
+  header .menu-btn{width: 4rem; height: 4rem; -webkit-mask: url("../images/common/btn_menu.svg") no-repeat center; background-color: #fff;}
   #aside{display: block; position: fixed; width: 100%; height: 100%; top: 0; right: -100%; z-index: 999; background-color: #000; transition: .3s;}
   #aside.on{right: 0;}
   #aside .aside-top{width: 100%; height: 6.4rem; padding: 0 1.6rem; box-sizing: border-box;}
-  #aside .aside-top .m-close{width: 4rem; height: 4rem; -webkit-mask: url("/images/common/btn_close.svg") no-repeat center; background-color: #fff;}
+  #aside .aside-top .m-close{width: 4rem; height: 4rem; -webkit-mask: url("../images/common/btn_close.svg") no-repeat center; background-color: #fff;}
   #aside .aside-con{padding: 3.2rem 2rem; display: flex; flex-direction: column; height: calc(100% - 6.4rem); box-sizing: border-box; overflow-y: auto;}
   #aside .aside-con .introduction-btn{margin-top: auto; align-self: flex-start;}
   #aside .menu-list > li .menu-list-li{cursor: pointer; border-bottom: 1px solid #555555; color: #666666; font-weight: 700; font-size: 2.4rem; line-height: 3.6rem; padding: 1.6rem 0; }

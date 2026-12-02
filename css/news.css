@@ -11,7 +11,7 @@
 
 /* ---------- 배너 이미지 (images/notice.jpg) ---------- */
 #news .sub-banner {
-    background: #111 url("/images/news/notice.jpg") center center / cover no-repeat;
+    background: #111 url("../images/news/notice.jpg") center center / cover no-repeat;
 }
 
 /* ---------- 배경/기본 초기화 ---------- */
