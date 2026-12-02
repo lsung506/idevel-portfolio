@@ -219,7 +219,6 @@ header.fix .gnb ul li{color: #333;}
 #aside{display: none;}
 
 .introduction-btn{background: #fff; color: #000; padding: 0.8rem 0; width: 15.4rem; height: 4rem; font-size: 2rem; border-radius: 7rem; line-height: 1.2; display: flex; align-items: center; justify-content: center;}
-.introduction-btn::before{content: ''; display: block; width: 0.8rem; height: 0.8rem; border-radius: 50%; background: #000; margin-right: 1rem;}
 .certification-marks{display: flex; gap: 0 2rem; margin-top: 4rem;}
 
 /* 본문 바로가기 (웹접근성) */
